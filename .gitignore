@@ -1,0 +1,16 @@
+node_modules/
+.wrangler/
+.env
+.env.*
+.dev.vars
+*.log
+__pycache__/
+*.pyc
+.DS_Store
+dist/
+*.sqlite
+*.sql
+*.zip
+*.tar
+*.tar.gz
+*.tgz

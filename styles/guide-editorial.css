@@ -1,0 +1,86 @@
+/* Compact editorial callout + guide FAQ — keep products first on small screens */
+.guide-why{
+  margin: 0.7rem 0 1rem;
+  padding: 0.75rem 0.9rem 0.8rem;
+  border-radius: 14px;
+  border: 1px solid rgba(156,127,46,.35);
+  background: rgba(20,17,21,.04);
+  color: inherit;
+}
+.kx-page .guide-why{
+  border-color: rgba(229,197,123,.35);
+  background: rgba(20,17,21,.55);
+  color: #FAF6F0;
+}
+.guide-why-kicker{
+  margin: 0 0 .25rem;
+  font-size: .72rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: #7A4A12;
+}
+.kx-page .guide-why-kicker{color:#E5C57B;}
+.guide-why p{
+  margin: 0 0 .4rem;
+  font-size: .92rem;
+  line-height: 1.4;
+}
+.guide-why p:last-child{margin-bottom:0;}
+.guide-why a{font-weight:600;}
+.guide-faq{margin: 1.6rem 0 1rem;}
+.guide-faq h2{margin-bottom:.7rem;}
+.guide-faq details{
+  border-top: 1px solid rgba(0,0,0,.08);
+  padding: .55rem 0;
+}
+.kx-page .guide-faq details{border-top-color:rgba(229,197,123,.22);}
+.guide-faq details:last-of-type{border-bottom: 1px solid rgba(0,0,0,.08);}
+.kx-page .guide-faq details:last-of-type{border-bottom-color:rgba(229,197,123,.22);}
+.guide-faq summary{
+  cursor: pointer;
+  font-weight: 650;
+  padding: .15rem 0;
+}
+.guide-faq details p{margin: .45rem 0 0; line-height: 1.45;}
+@media (max-width: 420px){
+  .guide-why{padding:.65rem .75rem .7rem; margin: .55rem 0 .8rem;}
+  .guide-why p{font-size:.88rem; line-height:1.38;}
+}
+
+.guide-advisor{margin:1.6rem 0 1.2rem;}
+.guide-advisor h2{margin:0 0 .5rem;font-size:1.15rem;}
+.guide-advisor p,.guide-advisor li{font-size:.95rem;line-height:1.45;}
+.guide-advisor ul{margin:.4rem 0 .6rem;padding-left:1.15rem;}
+.guide-mini-list{list-style:none;padding-left:0;margin:.5rem 0 0;}
+.guide-mini-list li{margin:0 0 .55rem;padding:.55rem .7rem;border:1px solid rgba(156,127,46,.3);border-radius:12px;background:rgba(20,17,21,.03);}
+.kx-page .guide-mini-list li{border-color:rgba(229,197,123,.3);background:rgba(20,17,21,.4);color:#FAF6F0;}
+.guide-mini-list a{font-weight:600;}
+@media (max-width:420px){
+  .guide-why{padding:.55rem .7rem;margin:.5rem 0 .7rem;}
+  .guide-why p{font-size:.86rem;line-height:1.35;}
+  .guide-advisor{margin:1.1rem 0;}
+  .guide-advisor h2{font-size:1.05rem;}
+  .guide-advisor p,.guide-advisor li{font-size:.9rem;}
+}
+
+.guide-advisor h3, .lux-tier h3, .guide-look-for h3{
+  margin:1rem 0 .35rem;
+  font-size:1.02rem;
+}
+.guide-look-for{
+  margin:.8rem 0 1rem;
+  padding:.75rem .9rem;
+  border-radius:14px;
+  border:1px solid rgba(156,127,46,.35);
+  background:rgba(20,17,21,.04);
+}
+.kx-page .guide-look-for{
+  border-color:rgba(229,197,123,.35);
+  background:rgba(20,17,21,.45);
+  color:#FAF6F0;
+}
+.guide-look-for h2, .guide-look-for .guide-why-kicker{margin-top:0;}
+.guide-ext-note{font-style:italic;font-size:.9em;}
+
+.ext-link-note{font-style:italic;font-size:.9em;margin:.2em 0 .5em;}

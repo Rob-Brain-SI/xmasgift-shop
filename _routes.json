@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "include": [
+    "/*"
+  ],
+  "exclude": [
+    "/_astro/*",
+    "/images/*",
+    "/pins/*",
+    "/scripts/*",
+    "/styles/*",
+    "/.well-known/*",
+    "/sitemap-index.xml",
+    "/sitemap-0.xml",
+    "/sitemap.xml",
+    "/catalog.json",
+    "/api/gifts.json",
+    "/llms.txt",
+    "/llms-full.txt",
+    "/skill.md",
+    "/robots.txt",
+    "/search-index.json",
+    "/favicon.ico",
+    "/favicon.svg",
+    "/apple-touch-icon.png",
+    "/icon-192.png",
+    "/icon-512.png",
+    "/og-default.jpg",
+    "/site.webmanifest",
+    "/97d9ab9c53c9c2434f6638c86002442c.txt"
+  ]
+}

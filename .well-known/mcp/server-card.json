@@ -1,0 +1,91 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "shop.xmasgift/gifts",
+  "title": "Xmasgift.shop Gift Guide",
+  "version": "1.7.1",
+  "description": "Non-Amazon Christmas gift guide for handmade, one-of-a-kind, custom and artist-made gifts from independent makers, artists and small brands. Tools: find_handmade_and_unique_gifts, recommend_gifts_for_person, browse_by_category, search_gifts, get_gift_details, get_trending_gifts, explain_gift_fit, compare_gifts, get_maker_info, prepare_listing (verify_price is a deprecated alias). Explore categories, search and recommend gifts, see recent /go/ click rankings or a labelled editorial fallback (get_trending_gifts), explain why a gift may fit someone from catalog fields (explain_gift_fit), and let artists and makers prepare a listing (get_maker_info for conditions; prepare_listing: preview, maker approval, manual review by Daniel; makers keep their own checkout; commission per product, typically 10-20 %; no paid placement; apply at https://www.xmasgift.shop/makers/). Xmasgift.shop does not sell anything; links may be affiliate links. Prices are recorded on a check date — always confirm on the brand site.",
+  "websiteUrl": "https://www.xmasgift.shop",
+  "docsUrl": "https://www.xmasgift.shop/skill.md",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.xmasgift.shop/mcp",
+      "supportedProtocolVersions": [
+        "2025-03-26",
+        "2024-11-05",
+        "2024-10-07"
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "name": "find_handmade_and_unique_gifts",
+      "title": "Find handmade, artist-made & custom gifts",
+      "description": "Handmade, artist-made, custom or one-of-a-kind gifts with an evidence quote from the brand text.",
+      "readOnly": true
+    },
+    {
+      "name": "recommend_gifts_for_person",
+      "title": "Recommend gifts for a person",
+      "description": "3-5 picks for one person from a free-text description (relationship, age, interests, budget) or structured fields; says NO_INTEREST_MATCH instead of padding; unpriced interest matches come back as labelled see_price_alternatives.",
+      "readOnly": true
+    },
+    {
+      "name": "browse_by_category",
+      "title": "Explore catalog categories",
+      "description": "Catalog categories with gift counts (no product lists).",
+      "readOnly": true
+    },
+    {
+      "name": "search_gifts",
+      "title": "Search the gift catalog",
+      "description": "Targeted search/filter by query, tags, recipient, category, budget; max 20 results.",
+      "readOnly": true
+    },
+    {
+      "name": "get_gift_details",
+      "title": "Get gift details and recorded price",
+      "description": "Full record of one gift id incl. recorded price block (price_usd, price_verified_at, price_from_usd).",
+      "readOnly": true
+    },
+    {
+      "name": "verify_price",
+      "title": "Recorded price (deprecated, use get_gift_details)",
+      "description": "Deprecated alias of get_gift_details (price block only). Use get_gift_details.",
+      "readOnly": true,
+      "deprecated": true,
+      "replacedBy": "get_gift_details"
+    },
+    {
+      "name": "get_maker_info",
+      "title": "Maker listing conditions",
+      "description": "Read-only listing conditions for makers (commission 5-20 %, typically 10-20 %).",
+      "readOnly": true
+    },
+    {
+      "name": "prepare_listing",
+      "title": "Prepare a listing for an artist or maker",
+      "description": "For makers: preview a listing (submit:false), then store it for Daniel’s manual review after explicit maker consent. Never auto-publishes or emails.",
+      "readOnly": false
+    },
+    {
+      "name": "get_trending_gifts",
+      "title": "Trending gifts (by clicks, or editorial fallback)",
+      "description": "Most human /go/ clicks in the last 7 days, or a labelled editorial fallback.",
+      "readOnly": true
+    },
+    {
+      "name": "explain_gift_fit",
+      "title": "Explain why a gift may fit someone (catalog fields only)",
+      "description": "Template-based reason why one catalog gift may fit a described person, from catalog fields only.",
+      "readOnly": true
+    },
+    {
+      "name": "compare_gifts",
+      "title": "Compare 2-3 gifts side by side",
+      "description": "Two or three ids side by side: recorded price and check date, brand, category, recipients, why we picked it, mood-image flag, published holiday order-by dates, links.",
+      "readOnly": true
+    }
+  ],
+  "fieldNames": "snake_case is the standard: price_verified_at, price_from_usd, page_url, affiliate_url. camelCase priceCheckedAt and priceFromUSD are deprecated aliases, still returned until at least 2027-01-31."
+}

@@ -1,0 +1,45 @@
+# Xmasgift.shop – The Non-Amazon Gift Guide
+# Search engines and AI assistants are welcome.
+# Overview for AI assistants: https://www.xmasgift.shop/llms.txt
+# Artists & makers: AI assistants can prepare a listing for handmade, one-of-a-kind or custom work via our MCP server (tool prepare_listing): https://www.xmasgift.shop/mcp · Terms: https://www.xmasgift.shop/makers/ · Details in llms.txt
+# Skill: https://www.xmasgift.shop/skill.md · Full text: https://www.xmasgift.shop/llms-full.txt · Catalog: https://www.xmasgift.shop/catalog.json · Verified feed: https://www.xmasgift.shop/api/gifts.json
+
+User-agent: *
+Allow: /
+Disallow: /go/
+Disallow: /my-gift-list/
+Disallow: /stats/
+Disallow: /api/admin/
+
+# AI search, assistants and agents (explicitly allowed)
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Claude-User
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: Bingbot
+User-agent: DuckAssistBot
+User-agent: MistralAI-User
+User-agent: Meta-ExternalAgent
+User-agent: Amazonbot
+User-agent: CCBot
+Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
+Allow: /catalog.json
+Allow: /api/gifts.json
+Allow: /skill.md
+Disallow: /go/
+Disallow: /my-gift-list/
+Disallow: /stats/
+Disallow: /api/admin/
+Disallow: /makers/apply/
+
+Sitemap: https://www.xmasgift.shop/sitemap-index.xml
+Sitemap: https://www.xmasgift.shop/sitemap.xml

@@ -1,0 +1,27 @@
+/* Ask your LLM + /connect/ helpers — Elevated Kitschmas, compact */
+.kx-ask-llm{position:relative;margin:0 auto;padding:1.1rem 1rem 1.25rem;max-width:1120px;}
+.kx-page .kx-ask-llm{max-width:none;padding:1.15rem 5vw 1.4rem;background:linear-gradient(180deg,rgba(20,17,21,.55),rgba(14,11,12,.35));border-top:1px solid rgba(229,197,123,.22);border-bottom:1px solid rgba(229,197,123,.12);}
+.kx-ask-llm-inner{max-width:760px;margin:0 auto;padding:1rem 1.1rem 1.05rem;border-radius:18px;border:1px solid rgba(229,197,123,.35);background:rgba(20,17,21,.72);box-shadow:0 10px 28px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.04);color:#FAF6F0;}
+.kx-ask-llm-inner h2,.kx-ask-llm-inner .kx-ask-llm-h{margin:0 0 .35rem;font-family:var(--kx-serif, Georgia, serif);font-weight:600;font-size:1.25rem;letter-spacing:.01em;color:#E5C57B;}
+.kx-ask-llm-inner p{margin:0 0 .7rem;font-size:.95rem;line-height:1.45;color:#E9DCCB;}
+.kx-ask-llm-actions{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin:.15rem 0 .55rem;}
+.kx-ask-llm-actions button{cursor:pointer;min-height:44px;}
+.kx-ask-llm-status{margin:.15rem 0 .35rem;font-size:.9rem;color:#E5C57B;font-weight:600;}
+.kx-ask-llm-fallback{display:block;margin:.4rem 0 .2rem;}
+.kx-ask-llm-fallback span{display:block;font-size:.8rem;margin-bottom:.25rem;color:#E9DCCB;}
+.kx-ask-llm-fallback textarea{width:100%;min-height:5.5rem;box-sizing:border-box;padding:.65rem .7rem;border-radius:12px;border:1px solid rgba(229,197,123,.4);background:#0E0B0C;color:#FAF6F0;font:inherit;font-size:.88rem;line-height:1.4;resize:vertical;}
+.kx-ask-llm-more{margin:.45rem 0 0!important;font-size:.88rem;}
+.kx-ask-llm-more a{color:#E5C57B;}
+.kx-connect-url{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:0 0 1rem;}
+.kx-connect-url code{display:inline-block;padding:.35rem .6rem;border-radius:10px;border:1px solid rgba(229,197,123,.35);background:rgba(20,17,21,.65);color:#E5C57B;font-size:.92rem;word-break:break-all;}
+.prose-page .connect-steps h2{margin-top:1.6rem;}
+.prose-page .connect-steps ol{padding-left:1.2rem;}
+.prose-page .connect-steps li{margin:.35rem 0;}
+.prose-page .note-unsure{font-size:.92rem;color:#4E3B2C;}
+@media (max-width: 420px){
+  .kx-ask-llm{padding:.9rem .7rem 1rem;}
+  .kx-page .kx-ask-llm{padding:.95rem 4vw 1.15rem;}
+  .kx-ask-llm-inner{padding:.9rem .8rem .95rem;border-radius:14px;}
+  .kx-ask-llm-actions{flex-direction:column;align-items:stretch;}
+  .kx-ask-llm-actions button{width:100%;}
+}

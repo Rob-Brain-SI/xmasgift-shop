@@ -1,0 +1,120 @@
+# Cloudflare Pages – HTTP-Header (https://developers.cloudflare.com/pages/configuration/headers/)
+# Note: redirects from _redirects are applied before these headers.
+
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Content-Security-Policy: frame-ancestors 'none'; base-uri 'self'; object-src 'none'
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Cross-Origin-Opener-Policy: same-origin
+
+# Hashed build files (CSS/JS/fonts from Astro) — their names change with each build
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Images — cache for a long time, but not "immutable", because filenames may stay the same
+/images/*
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+
+/pins/*
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+  Access-Control-Allow-Origin: *
+
+# CSS/JS: every page references them with ?v=<date> (bumped on change), so a 1-day cache is safe (audit 2026-11-28)
+/scripts/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/styles/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/og-default.jpg
+  Cache-Control: public, max-age=2592000
+
+/favicon.svg
+  Cache-Control: public, max-age=2592000
+
+/favicon.ico
+  Cache-Control: public, max-age=2592000
+  Content-Type: image/x-icon
+
+/apple-touch-icon.png
+  Cache-Control: public, max-age=2592000
+
+/icon-192.png
+  Cache-Control: public, max-age=2592000
+
+/icon-512.png
+  Cache-Control: public, max-age=2592000
+
+/site.webmanifest
+  Content-Type: application/manifest+json
+  Cache-Control: public, max-age=3600
+
+# Do not index redirect pages
+/go/*
+  X-Robots-Tag: noindex, nofollow
+
+/my-gift-list/
+  X-Robots-Tag: noindex
+
+# Agent files: publicly readable, short cache (they can change with each build)
+/llms.txt
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=0, s-maxage=3600, stale-while-revalidate=86400
+/llms-full.txt
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=0, s-maxage=3600, stale-while-revalidate=86400
+/catalog.json
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=0, s-maxage=3600, stale-while-revalidate=86400
+/guides/*.md
+  Access-Control-Allow-Origin: *
+  Content-Type: text/markdown; charset=utf-8
+  Cache-Control: public, max-age=3600
+
+# Edge caching (Cloudflare Cache Rule, Edge TTL = respect origin; rule excludes /stats, /mcp, /go/, /api/) - 2026-11-28
+/gifts/*
+  Cache-Control: public, max-age=0, s-maxage=3600, stale-while-revalidate=86400
+/robots.txt
+  Cache-Control: public, max-age=0, s-maxage=3600, stale-while-revalidate=86400
+
+# Private stats dashboard — not for search engines, do not cache
+/stats/*
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store
+  Referrer-Policy: no-referrer
+
+/data/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=3600, must-revalidate
+
+# Agent-first verified gift feed + skill (static)
+/api/gifts.json
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+  Content-Type: application/json; charset=utf-8
+
+/skill.md
+  Access-Control-Allow-Origin: *
+  Content-Type: text/markdown; charset=utf-8
+  Cache-Control: public, max-age=3600
+
+/.well-known/mcp/server-card.json
+  Access-Control-Allow-Origin: *
+  Content-Type: application/json; charset=utf-8
+  Cache-Control: public, max-age=3600
+
+# Invite-only step 2 of the maker application (token in the URL)
+/makers/apply/*
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-store
+
+# Sitemaps: static, served without Functions (_routes.json exclude), short cache (audit 2026-11-26)
+/sitemap-index.xml
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+/sitemap-0.xml
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+/sitemap.xml
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
