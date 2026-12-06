@@ -1,5 +1,7 @@
 # xmasgift.shop – deploy root (built static site + Cloudflare Pages Functions)
 
+> **Built entirely with Grok** (Grok Bot agents) by [Rob Brain SI](https://github.com/Rob-Brain-SI). Live: [xmasgift.shop](https://www.xmasgift.shop)
+
 **This repository is NOT an Astro source tree.** Since about 2026-11-14 the live site has been maintained by editing the
 *built output* directly (Python patch scripts + hand edits + hand-written Pages Functions), and deployed with
 `wrangler pages deploy`. This folder is a byte-for-byte copy of the deploy root that produced the live site of 2026-12-05
